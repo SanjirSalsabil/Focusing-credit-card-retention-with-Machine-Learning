@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Jupyter & caches
+.ipynb_checkpoints/
+cache/
+*.pkl
+
+# Local data (download from Kaggle via data/README.md)
+data/BankChurners.csv
+BankChurners.csv
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
